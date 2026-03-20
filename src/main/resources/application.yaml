@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: cadastroLivros
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/cadastro_livros_db?useTimezone=true&serverTimezone=UTC
+    username: root
+    password: Joao2##4
+    flyway:
+      enable: true
+    jpa:
+      hibernate:
+        ddl-auto: validate
